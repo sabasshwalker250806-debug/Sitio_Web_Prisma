@@ -1,0 +1,1012 @@
+
+/* =========================================================
+   I.E.P. PRISMA - PUEBLO NUEVO
+   HOJA DE ESTILOS PRINCIPAL
+========================================================= */
+
+/* ==================== VARIABLES ==================== */
+
+:root {
+    --rojo: #c51e35;
+    --rojo-oscuro: #98152b;
+    --rojo-claro: #fff0f2;
+
+    --azul: #26358c;
+    --azul-oscuro: #18245d;
+
+    --blanco: #ffffff;
+    --negro: #24252b;
+    --gris: #666975;
+    --gris-claro: #f6f6f8;
+    --borde: #e8e8ed;
+
+    --sombra: 0 8px 30px rgba(0, 0, 0, 0.07);
+    --transicion: 0.3s ease;
+
+    --ancho-maximo: 1180px;
+}
+
+/* ==================== REINICIO ==================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanco);
+    color: var(--negro);
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style-position: inside;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+.container {
+    width: min(var(--ancho-maximo), 92%);
+    margin: 0 auto;
+}
+
+/* ==================== BARRA SUPERIOR ==================== */
+
+.top-bar {
+    background-color: var(--azul);
+    color: var(--blanco);
+    font-size: 13px;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 0;
+}
+
+/* ==================== CABECERA ==================== */
+
+.header {
+    background-color: var(--blanco);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 88px;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-text h1 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--azul);
+    letter-spacing: 1px;
+}
+
+.logo-text span {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+/* ==================== NAVEGACIÓN ==================== */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navbar a {
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transicion);
+}
+
+.navbar a:hover {
+    color: var(--rojo);
+}
+
+.nav-contact {
+    background-color: var(--rojo);
+    color: var(--blanco) !important;
+    padding: 12px 20px;
+    border-radius: 7px;
+}
+
+.nav-contact:hover {
+    background-color: var(--rojo-oscuro);
+}
+
+/* BOTÓN MENÚ MÓVIL */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--rojo);
+    cursor: pointer;
+}
+
+/* ==================== PORTADA ==================== */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            100deg,
+            rgba(35, 10, 18, 0.94),
+            rgba(90, 10, 28, 0.78),
+            rgba(40, 15, 35, 0.62)
+        ),
+        url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1900&q=85")
+        center / cover no-repeat;
+
+    color: var(--blanco);
+    padding: 110px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* TEXTO DE PORTADA */
+
+.hero-text {
+    max-width: 730px;
+}
+
+.hero-label {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.hero-text h2 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.15;
+    margin: 25px 0;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.hero-text h2 span {
+    display: block;
+    color: #ff667b;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #f1e7eb;
+    max-width: 650px;
+}
+
+/* BOTONES */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 23px;
+    border-radius: 7px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: var(--transicion);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primary {
+    background-color: var(--rojo);
+    color: var(--blanco);
+}
+
+.btn-primary:hover {
+    background-color: var(--rojo-oscuro);
+}
+
+.btn-secondary {
+    border: 1px solid var(--blanco);
+    color: var(--blanco);
+}
+
+.btn-secondary:hover {
+    background-color: var(--blanco);
+    color: var(--rojo);
+}
+
+/* LOGO EN PORTADA */
+
+.hero-image {
+    width: 245px;
+    flex-shrink: 0;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+/* ==================== SECCIONES ==================== */
+
+.section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-label {
+    color: var(--rojo);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.section-heading h2,
+.institution h2,
+.uniform-content h2,
+.contact-info h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.section-heading p {
+    color: var(--gris);
+    margin-top: 15px;
+}
+
+/* ==================== INSTITUCIÓN ==================== */
+
+.institution-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.institution-content p {
+    color: var(--gris);
+    margin-bottom: 20px;
+}
+
+/* TARJETAS INSTITUCIONALES */
+
+.institution-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.info-card {
+    padding: 35px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    background-color: var(--blanco);
+    transition: var(--transicion);
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--sombra);
+    border-color: var(--rojo);
+}
+
+.info-card h3 {
+    font-size: 21px;
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: var(--gris);
+    font-size: 15px;
+}
+
+/* ==================== MISIÓN Y VISIÓN ==================== */
+
+.mission-vision {
+    background-color: var(--gris-claro);
+}
+
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.mission-card,
+.vision-card {
+    background-color: var(--blanco);
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid var(--borde);
+    transition: var(--transicion);
+}
+
+.mission-card:hover,
+.vision-card:hover {
+    box-shadow: var(--sombra);
+    transform: translateY(-5px);
+}
+
+.mission-card h2,
+.vision-card h2 {
+    font-size: 30px;
+    color: var(--azul);
+    margin-bottom: 15px;
+}
+
+.mission-card p,
+.vision-card p {
+    color: var(--gris);
+}
+
+/* ==================== NIVELES EDUCATIVOS ==================== */
+
+.educational-levels {
+    background-color: var(--gris-claro);
+}
+
+.levels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.level-card {
+    background-color: var(--blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: var(--transicion);
+}
+
+.level-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--sombra);
+}
+
+/* FOTOGRAFÍAS DE LOS NIVELES */
+
+.level-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.level-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.level-card:hover .level-image img {
+    transform: scale(1.06);
+}
+
+/* CONTENIDO DE TARJETAS */
+
+.level-content {
+    padding: 28px;
+}
+
+.level-label {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--rojo);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.level-content h3 {
+    font-size: 23px;
+    color: var(--azul);
+    margin: 10px 0;
+}
+
+.level-content p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.level-content ul {
+    margin-top: 18px;
+}
+
+.level-content li {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* ==================== UNIFORME ==================== */
+
+.uniform-section {
+    background-color: var(--blanco);
+}
+
+.uniform-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.uniform-image img {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+}
+
+.uniform-content h2 {
+    color: var(--azul);
+}
+
+.uniform-content p {
+    color: var(--gris);
+    margin-top: 20px;
+}
+
+/* ==================== LOGROS ==================== */
+
+.achievements {
+    background-color: var(--gris-claro);
+}
+
+.achievement-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.achievement-card {
+    overflow: hidden;
+    background-color: var(--blanco);
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+
+.achievement-card img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.achievement-info {
+    padding: 30px;
+}
+
+.achievement-info h3 {
+    color: var(--azul);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.achievement-info p {
+    color: var(--gris);
+}
+
+/* ==================== VIDA ESCOLAR ==================== */
+
+.school-life {
+    background-color: var(--blanco);
+}
+
+.school-life-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.life-card {
+    padding: 30px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    transition: var(--transicion);
+}
+
+.life-card:hover {
+    box-shadow: var(--sombra);
+    border-color: var(--rojo);
+    transform: translateY(-5px);
+}
+
+.life-card h3 {
+    font-size: 20px;
+    color: var(--azul);
+    margin-bottom: 10px;
+}
+
+.life-card p {
+    color: var(--gris);
+}
+
+/* ==================== ADMISIÓN ==================== */
+
+.admission {
+    background: linear-gradient(
+        110deg,
+        var(--rojo-oscuro),
+        var(--rojo)
+    );
+    color: var(--blanco);
+}
+
+.admission-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.admission-content .section-label {
+    color: #ffd0d7;
+}
+
+.admission-content h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.2;
+    max-width: 750px;
+}
+
+.admission-content p {
+    color: #f8e5e9;
+    margin-top: 18px;
+    max-width: 650px;
+}
+
+.admission-content .btn {
+    background-color: var(--blanco);
+    color: var(--rojo);
+    white-space: nowrap;
+}
+
+.admission-content .btn:hover {
+    background-color: var(--rojo-claro);
+}
+
+/* ==================== CONTACTO ==================== */
+
+.contact {
+    background-color: var(--gris-claro);
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.contact-info h2 {
+    color: var(--azul);
+}
+
+.contact-info > p {
+    color: var(--gris);
+    margin-top: 18px;
+}
+
+.contact-details {
+    margin-top: 35px;
+}
+
+.contact-item {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--borde);
+}
+
+.contact-item h3 {
+    color: var(--azul);
+    font-size: 17px;
+}
+
+.contact-item p {
+    color: var(--gris);
+}
+
+/* FORMULARIO */
+
+.contact-form {
+    background-color: var(--blanco);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+
+.contact-form h3 {
+    font-size: 24px;
+    color: var(--azul);
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: 700;
+    font-size: 14px;
+    margin: 15px 0 7px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9d9df;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    transition: var(--transicion);
+    background-color: var(--blanco);
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: var(--rojo);
+    box-shadow: 0 0 0 3px rgba(197, 30, 53, 0.1);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#form-message {
+    margin-top: 15px;
+    color: var(--rojo);
+    font-size: 14px;
+}
+
+/* ==================== PIE DE PÁGINA ==================== */
+
+.footer {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.footer-logo h3 {
+    font-size: 17px;
+}
+
+.footer-logo p {
+    font-size: 13px;
+    color: #d7d9e8;
+}
+
+.footer-content > p {
+    font-size: 12px;
+    color: #d7d9e8;
+}
+
+.footer-content > a {
+    font-size: 13px;
+    color: var(--blanco);
+    font-weight: 700;
+    transition: var(--transicion);
+}
+
+.footer-content > a:hover {
+    color: #ff8798;
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        gap: 13px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero-image {
+        width: 190px;
+    }
+
+    .hero-content {
+        gap: 30px;
+    }
+
+    .institution-cards,
+    .levels-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .levels-grid .level-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 600px;
+        width: 100%;
+        margin: auto;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 768px) {
+
+    .top-bar .container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .top-bar .container p:last-child {
+        display: none;
+    }
+
+    .header-container {
+        min-height: 75px;
+    }
+
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-text h1 {
+        font-size: 16px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        right: 0;
+        background-color: var(--blanco);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 12px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .navbar a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .nav-contact {
+        text-align: center;
+    }
+
+    /* PORTADA */
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-text h2 {
+        font-size: 43px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        width: 145px;
+        align-self: center;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+
+    /* SECCIONES */
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .institution-cards,
+    .mission-vision-grid,
+    .levels-grid,
+    .uniform-container,
+    .school-life-grid,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .levels-grid .level-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .section-heading {
+        text-align: left;
+    }
+
+    .institution-content {
+        text-align: left;
+    }
+
+    .institution-cards {
+        margin-top: 35px;
+    }
+
+    .mission-card,
+    .vision-card {
+        padding: 30px;
+    }
+
+    .level-image {
+        height: 250px;
+    }
+
+    .uniform-container {
+        gap: 35px;
+    }
+
+    .contact-container {
+        gap: 35px;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    /* ADMISIÓN */
+
+    .admission-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admission-content .btn {
+        width: 100%;
+    }
+
+    /* FOOTER */
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 480px) {
+
+    .hero-text h2 {
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .section-heading h2,
+    .institution h2,
+    .uniform-content h2,
+    .contact-info h2 {
+        font-size: 31px;
+    }
+
+    .info-card,
+    .level-content,
+    .life-card {
+        padding: 25px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+}
